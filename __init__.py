@@ -1,1 +1,1 @@
-from log2 import calculate
+from .log2 import calculate
