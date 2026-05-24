@@ -1,0 +1,1 @@
+from log2 import calculate
